@@ -112,3 +112,6 @@ done on the same machine to simulate no network interference, seems to show a
 speed-up of a similar magnitude, finishing in around 35 minutes. This fulfills
 the goal of moving the performance bottleneck away from validation and towards
 the network's supply of blocks.
+
+Update: Implementing some p2p improvements I was able to sync to tip on a
+server with a 10gbps in 16 minutes.
